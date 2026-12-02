@@ -1,5 +1,5 @@
 import { useEffect, useContext, useState } from "react";
-import { ShopContext } from "../context/ShowContext";
+import { ShopContext } from "../context/ShopContext";
 import { assets } from "../assets/assets";
 import Title from "../components/Title";
 import ProductItem from "../components/ProductItem";
@@ -76,7 +76,7 @@ const Collection = () => {
   }, [sortType]);
 
   return (
-    <div className="flex flex-col sm:flex-row gap-1 sm:gap-10 p-10 border-t">
+    <div className="flex flex-col sm:flex-row gap-1 sm:gap-10 p-10">
       {/* filter left side */}
 
       <div className="min-w-60 ">

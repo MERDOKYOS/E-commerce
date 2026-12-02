@@ -1,16 +1,10 @@
 import React, { useContext, useEffect, useState } from "react";
-import { ShopContext } from "../context/ShowContext";
+import { ShopContext } from "../context/ShopContext";
 import Title from "./Title";
 import ProductItem from "./ProductItem";
 
 const LatestCollection = () => {
   const { products } = useContext(ShopContext);
-
-  // console.log("STEP 4: LATEST COLLECTION");
-  // console.log("Products received:", products);
-  // console.log("First product:", products[0]);
-  // console.log("First product ID:", products[0]?._id);
-
   const [latestProduct, setLatestProducts] = useState([]);
 
   useEffect(() => {
