@@ -3,7 +3,7 @@ import { ShopContext } from "../context/ShopContext";
 import Title from "../components/Title";
 
 const Cart = () => {
-  const { products, currency, delivery_fee, cartItems, setCartItem } =
+  const { products, currency, delivery_fee, cartItems, setCartItem, navigate } =
     useContext(ShopContext);
 
   const tempData = [];
@@ -157,7 +157,10 @@ const Cart = () => {
               {total}
             </p>
           </div>
-          <button className="border-none rounded bg-black text-white py-2 px-2 w-full mt-5 active:bg-gray-600 transition-all duration-200">
+          <button
+            onClick={() => navigate("/place-order")}
+            className="border-none rounded bg-black text-white py-2 px-2 w-full mt-5 active:bg-gray-600 transition-all duration-200"
+          >
             Place Order
           </button>
         </div>
